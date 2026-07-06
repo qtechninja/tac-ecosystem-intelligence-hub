@@ -1,0 +1,19 @@
+{
+  "name": "TAC Ecosystem Intelligence Hub",
+  "slug": "tac-ecosystem-intelligence-hub",
+  "created_at": "2026-07-06T17:01:25.761Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://tac-ecosystem-intelligence-hub-web.onrender.com",
+    "backend_prod": "https://tac-ecosystem-intelligence-hub-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
